@@ -1,0 +1,22 @@
+﻿[project]
+name = "worldlens-ai"
+version = "0.1.0"
+description = "An Agentic AI-powered Global Knowledge Intelligence Platform."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+worldlens = "worldlens:main"
+
+[build-system]
+requires = ["uv_build>=0.11.14,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.uv.build-backend]
+module-name = "worldlens"
+module-root = "src"
